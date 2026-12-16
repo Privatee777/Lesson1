@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    width: 100%;
+}
+
+.hero {
+    min-height: 280px;
+    background-image: linear-gradient(
+        to right,
+        rgba(0, 50, 30, 0.85),
+        rgba(0, 50, 30, 0.1)
+    ), url("https://images.unsplash.com/photo-1622279457486-62dcc4a431d6");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 30px 6%;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 32px;
+    margin: 0 0 10px;
+}
+
+.hero-content p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.hero-content button {
+    background-color: #a3e635;
+    color: #12351e;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.programs {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 20px 6%;
+    background-color: white;
+}
+
+.program-card {
+    background-color: #f1f7f2;
+    padding: 20px;
+    text-align: center;
+    border-radius: 7px;
+    flex: 1;
+}
+
+.program-card h1 {
+    font-size: 30px;
+    margin: 0 0 8px;
+}
+
+.program-card h2 {
+    font-size: 18px;
+    margin: 5px 0 8px;
+    color: black;
+}
+
+.program-card p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    margin: 0;
+}
+
+footer {
+    background-color: #064e3b;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 12px 4%;
+    }
+
+    .navbar h2 {
+        font-size: 17px;
+    }
+
+    .navbar ul {
+        gap: 10px;
+    }
+
+    .navbar li {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 260px;
+        padding: 25px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .programs {
+        flex-direction: column;
+    }
+}
